@@ -231,8 +231,8 @@ Ganti `[Nama Anggota 1]` dan `[Nama Anggota 2]` dengan nama asli. Seluruh bagian
 
 | Peran | Tugas |
 |---|---|
-| **[Nama Anggota 1]** (praktik) | Menjalankan seluruh kode di notebook secara manual di komputer lokal dengan Jupyter; mengambil tangkapan layar sebagai bukti; mencatat versi library dan spesifikasi laptop; membuat repo dan push ke GitHub; memasukkan dataset (database) ke repo; mengambil kesimpulan dari hasil yang keluar; menyerahkan angka hasil ke Anggota 2 |
-| **[Nama Anggota 2]** (laporan) | Menyusun jurnal/paper (abstrak, pendahuluan, metode, hasil, pembahasan, kesimpulan, daftar pustaka APA) dan membuat PPT presentasi, memakai angka dan kesimpulan dari Anggota 1 serta bahan di README ini |
+| **Muhammad Ikhsan Azis - 251572010014** (praktik) | Menjalankan seluruh kode di notebook secara manual di komputer lokal dengan Jupyter; mengambil tangkapan layar sebagai bukti; mencatat versi library dan spesifikasi laptop; membuat repo dan push ke GitHub; memasukkan dataset (database) ke repo; mengambil kesimpulan dari hasil yang keluar; menyerahkan angka hasil ke Anggota 2 |
+| **Muhammad Ihsan Adz-Dzikra - 251552010007** (laporan) | Menyusun jurnal/paper (abstrak, pendahuluan, metode, hasil, pembahasan, kesimpulan, daftar pustaka APA) dan membuat PPT presentasi, memakai angka dan kesimpulan dari Anggota 1 serta bahan di README ini |
 
 Alur kerja:
 
