@@ -267,3 +267,9 @@ jupyter notebook
 ```
 
 Buka `DryBean_Classification.ipynb` lalu jalankan semua cell secara manual di komputer lokal. Bagian nested CV memakan waktu beberapa menit.
+
+##LINK
+
+Journal terkait Ozkan : https://www.sciencedirect.com/science/article/abs/pii/S0168169919311573?via%3Dihub
+Link download Data Set : https://archive.ics.uci.edu/dataset/602/dry+bean
+Salinan Jurnal Kokla & Ozkan : https://id.scribd.com/document/519892237/10-1016-j-compag-2020-105507
